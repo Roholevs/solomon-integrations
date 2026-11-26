@@ -1,0 +1,12 @@
+{
+  "name": "solomon-integrations",
+  "description": "Solomon local AI for Claude Code",
+  "owner": { "name": "Roholevs", "url": "https://github.com/Roholevs" },
+  "plugins": [
+    {
+      "name": "solomon",
+      "source": "./",
+      "description": "Local Solomon model as MCP tools, the solomon-coder subagent, setup/usage skills and automatic CLI updates"
+    }
+  ]
+}

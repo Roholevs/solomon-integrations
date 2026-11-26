@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Fake "claude" CLI for tests: records calls, keeps MCP state in $HOME/.claude-stub-mcp
+log="$HOME/claude-stub.log"; state="$HOME/.claude-stub-mcp"
+echo "claude $*" >> "$log"
+case "$1 $2" in
+  "mcp get") [ -f "$state" ] && { cat "$state"; exit 0; }; echo "No MCP server named $3" >&2; exit 1 ;;
+  "mcp add") shift 2; printf '%s\n' "$*" > "$state"; printf '{"mcpServers":{"solomon":"%s"}}\n' "$*" > "$HOME/.claude.json"; echo "Added stdio MCP server solomon"; exit 0 ;;
+  "mcp remove") rm -f "$state"; echo "Removed MCP server solomon"; exit 0 ;;
+  "plugin list") echo "No plugins installed"; exit 0 ;;
+esac
+exit 0

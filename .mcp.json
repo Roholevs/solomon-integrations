@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "solomon": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/skills/solomon-setup/scripts/solomon-mcp.sh",
+      "args": []
+    }
+  }
+}

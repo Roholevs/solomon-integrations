@@ -1,0 +1,20 @@
+{
+  "name": "solomon",
+  "displayName": "Solomon (local AI)",
+  "version": "1.0.0",
+  "description": "Use Solomon, a free local model runner, from Claude Code: MCP tools ask/chat/summarize/complete, the solomon-coder subagent, setup and usage skills, and a daily checksum-verified update of the solomon CLI at session start.",
+  "author": {
+    "name": "Roholevs",
+    "url": "https://github.com/Roholevs"
+  },
+  "homepage": "https://github.com/Roholevs/solomon-integrations",
+  "repository": "https://github.com/Roholevs/solomon-integrations",
+  "license": "MIT",
+  "keywords": [
+    "local-llm",
+    "gguf",
+    "mcp",
+    "privacy",
+    "offline"
+  ]
+}

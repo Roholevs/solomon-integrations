@@ -1,0 +1,9 @@
+# Installed by: solomon-setup.sh auto-update on
+[Unit]
+Description=Check for a newer Solomon CLI release (checksum-verified update)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=__UPDATE__ --if-due --quiet
+Nice=10

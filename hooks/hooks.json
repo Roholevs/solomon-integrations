@@ -1,0 +1,17 @@
+{
+  "description": "Once a day at session start: install a newer solomon CLI release if there is one (SHA256SUMS verified)",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/skills/solomon-setup/scripts/solomon-setup.sh update --if-due --hook",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}
